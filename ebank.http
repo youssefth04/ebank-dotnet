@@ -1,0 +1,6 @@
+@ebank_HostAddress = http://localhost:5216
+
+GET {{ebank_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

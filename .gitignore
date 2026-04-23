@@ -1,0 +1,63 @@
+# Visual Studio
+.vs/
+.vscode/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+.claude
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+
+# EF Core
+Migrations/
+.bin
+# Logs
+logs/
+*.log
+.obj
+.Migrations
+# Build directories
+/bin/
+/obj/
+
+# IDE and user files
+*.csproj.user
+.idea/
+.vs/
+
+# Sensitive config (généralement pas versionné pour la prod)
+appsettings.Development.json
+appsettings.Production.json
+
+# Logs and temp
+*.log
+*.tmp
+
+# Cache (le dossier .claude que vous avez)
+.claude/
+
+# Migration files - À commenter/décommenter selon votre stratégie
+# /Migrations/
