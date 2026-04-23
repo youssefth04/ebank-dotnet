@@ -13,7 +13,6 @@ build/
 bld/
 [Bb]in/
 [Oo]bj/
-.claude
 # User-specific files
 *.suo
 *.user
@@ -55,9 +54,3 @@ appsettings.Production.json
 # Logs and temp
 *.log
 *.tmp
-
-# Cache (le dossier .claude que vous avez)
-.claude/
-
-# Migration files - À commenter/décommenter selon votre stratégie
-# /Migrations/
